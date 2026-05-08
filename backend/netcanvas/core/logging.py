@@ -20,4 +20,5 @@ def configure_logging() -> None:
 
 
 def get_logger(name: str) -> FilteringBoundLogger:
-    return structlog.get_logger(name)
+    logger: FilteringBoundLogger = structlog.get_logger(name)
+    return logger

@@ -1,14 +1,14 @@
+from collections.abc import AsyncGenerator
 from contextlib import asynccontextmanager
-from typing import AsyncGenerator
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+from netcanvas.api.router import api_router
 from netcanvas.config import settings
 from netcanvas.core.db import engine
 from netcanvas.core.errors import register_exception_handlers
 from netcanvas.core.logging import configure_logging
-from netcanvas.api.router import api_router
 
 
 @asynccontextmanager

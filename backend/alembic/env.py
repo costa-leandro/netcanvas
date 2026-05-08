@@ -9,10 +9,9 @@ from sqlalchemy.ext.asyncio import async_engine_from_config
 from netcanvas.config import settings
 from netcanvas.core.db import Base
 
-# Import all models here so they are registered with Base metadata.
-# Uncomment as modules are implemented:
-# from netcanvas.modules.identity import models as identity_models  # noqa: F401
-# from netcanvas.modules.cmdb import models as cmdb_models  # noqa: F401
+# All models must be imported here so Alembic autogenerate picks them up.
+from netcanvas.modules.identity import models as identity_models  # noqa: F401
+from netcanvas.modules.cmdb import models as cmdb_models  # noqa: F401
 # from netcanvas.modules.diagrams import models as diagrams_models  # noqa: F401
 # from netcanvas.modules.vault import models as vault_models  # noqa: F401
 # from netcanvas.modules.docs import models as docs_models  # noqa: F401

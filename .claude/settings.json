@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rtk ls *)",
+      "Bash(python3 -c ' *)",
+      "Bash(rtk git commit -m ' *)",
+      "Bash(python3.12 --version)",
+      "Bash(python3.12 -m venv .venv)",
+      "Bash(/opt/homebrew/bin/python3.12 -m ensurepip --upgrade)",
+      "Bash(rtk brew *)",
+      "Bash(pip3.12 --version)",
+      "Bash(pip3 --version)",
+      "Bash(/opt/homebrew/bin/python3.12 -m venv .venv --without-pip)",
+      "Bash(/opt/homebrew/lib/python3.12/site-packages/pip install *)",
+      "Bash(rtk find *)",
+      "Bash(/opt/homebrew/bin/pip3 install *)",
+      "Bash(.venv/bin/python3.12 -m pip --version)",
+      "Bash(find /opt/homebrew -name \"pip\" -o -name \"pip3\" 2>/dev/null | head -5)",
+      "Read(//opt/homebrew/**)",
+      "Bash(PYTHONPATH=/opt/homebrew/lib/python3.12/site-packages .venv/bin/python3.12 -m pip install pip -q)",
+      "Bash(uv venv *)",
+      "Bash(rtk uv *)",
+      "Bash(.venv/bin/python -m pip list)",
+      "Bash(rtk git *)"
+    ]
+  }
+}
